@@ -62,7 +62,6 @@ Mammographic-Mass-Classification/
 └── README.md
 ```
 
-*Note: Adjust filenames and folder structure according to the actual files uploaded to the repository.*
 
 ## Key Learning Outcomes
 
